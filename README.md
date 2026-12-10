@@ -1,7 +1,8 @@
 # When the Mountain Calls: The ASCII Roguelike
 
-[![make.fun](https://make.fun/badge/shusay12/makefun-u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890)](https://make.fun/bounty/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890)
-[![make.fun](https://make.fun/badge/shusay12/makefun-u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890?metric=score)](https://make.fun/bounty/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890)
+[![make.fun](https://make.fun/badge/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890.svg)](https://make.fun/bounty/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890)
+[![rank](https://make.fun/badge/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890/shusay12/makefun-u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890/rank.svg)](https://make.fun/bounty/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890)
+[![reward](https://make.fun/badge/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890/shusay12/makefun-u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890/reward.svg)](https://make.fun/bounty/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890)
 
 An original desktop browser ASCII roguelike for the make.fun bounty [u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890](https://make.fun/bounty/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890): one adventurer (@) crosses a seeded mountain pass of nine connected regions, one keyboard turn at a time. Each seed sets a single quest — recover a relic, break a curse, or drive out a beast. A true clue points the way, the gear you find gets you past the danger, and the pass changes when you turn back through it. Death ends the run.
 
